@@ -1,11 +1,9 @@
 ---
 name: beginning-anew-ceremony
-description: A structured four-step practice for healing relationships and restoring
-  communication, derived from Thich Nhat Hanh's Plum Village tradition. This practice
-  transforms conflict into connection throu...
+description: A structured four-step practice for healing relationships and restoring communication, derived from Thich Nhat Hanh's Plum Village tradition. This practice transforms conflict into connection throu...
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - beginning-anew-ceremony
@@ -378,4 +376,3 @@ Derived from Thich Nhat Hanh's teaching and the Plum Village tradition, particul
 
 **Why this works:**
 This example demonstrates the key principles of the skill by [explanation of what makes it effective].
-
